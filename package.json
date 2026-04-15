@@ -6,12 +6,17 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seed:sanity": "node --env-file=.env.local ./node_modules/sanity/bin/sanity exec scripts/seed-sample-data.mjs --with-user-token"
   },
   "dependencies": {
+    "@sanity/image-url": "^2.1.1",
+    "@sanity/vision": "^5.19.0",
     "next": "16.2.2",
+    "next-sanity": "^12.2.1",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "sanity": "^5.19.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
